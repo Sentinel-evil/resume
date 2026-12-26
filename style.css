@@ -76,18 +76,34 @@ a:hover {
     text-decoration: underline;
 }
 
+.two-columns {
+    display: flex;
+    gap: 28px;
+    align-items: flex-start;
+}
+
+.two-columns > section {
+    flex: 1;
+}
+
 .skills-columns {
     display: flex;
-    gap: 32px;
+    gap: 14px;
 }
 
 .skills-column {
     flex: 1;
 }
 
+.skills-column p {
+    margin: 0 0 6px 0;
+    font-size: 0.92em;
+}
+
 .skills-list {
     list-style: none;
     padding-left: 0;
+    margin: 0;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -96,10 +112,10 @@ a:hover {
 .skills-list li {
     background-color: #e0e7ff;
     color: #1e40af;
-    padding: 6px 14px;
+    padding: 3px 10px;
     border-radius: 8px;
-    margin-bottom: 8px;
-    font-size: 0.95em;
+    margin-bottom: 5px;
+    font-size: 0.88em;
 }
 
 @media (max-width: 600px) {
@@ -124,6 +140,11 @@ a:hover {
     .contacts span {
         display: block;
         margin-bottom: 5px;
+    }
+
+    .two-columns {
+        flex-direction: column;
+        gap: 0;
     }
 
     .skills-columns {
