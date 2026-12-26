@@ -8,8 +8,8 @@ body {
 
 .container {
     max-width: 800px;
-    margin: 40px auto;
-    padding: 40px;
+    margin: 20px auto;
+    padding: 28px 36px;
     background-color: #ffffff;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     border-radius: 8px;
@@ -19,7 +19,7 @@ header {
     display: flex;
     align-items: center;
     gap: 24px;
-    margin-bottom: 30px;
+    margin-bottom: 18px;
 }
 
 img {
@@ -44,13 +44,19 @@ h1 {
 }
 
 section {
-    margin-bottom: 24px;
+    margin-bottom: 14px;
 }
 
 h2 {
     color: #2563eb;
     border-bottom: 2px solid #eeeeee;
-    padding-bottom: 5px;
+    padding-bottom: 4px;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+p {
+    margin: 6px 0;
 }
 
 .date {
@@ -61,10 +67,11 @@ h2 {
 
 ul {
     padding-left: 20px;
+    margin: 6px 0;
 }
 
 li {
-    margin-bottom: 8px;
+    margin-bottom: 4px;
 }
 
 a {
@@ -155,7 +162,7 @@ a:hover {
 
 .print-btn {
     display: inline-block;
-    margin-top: 14px;
+    margin-top: 8px;
     padding: 10px 20px;
     background-color: #2563eb;
     color: #ffffff;
