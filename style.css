@@ -134,19 +134,21 @@ a:hover {
 
 .print-btn {
     display: inline-block;
-    margin-top: 20px;
-    padding: 12px 24px;
-    background-color: #2980b9;
+    margin-top: 14px;
+    padding: 10px 20px;
+    background-color: #2563eb;
     color: #ffffff;
     border: none;
-    border-radius: 6px;
-    font-size: 16px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.95em;
+    font-weight: 600;
     cursor: pointer;
     transition: background-color 0.2s;
 }
 
 .print-btn:hover {
-    background-color: #1f6391;
+    background-color: #1d4ed8;
 }
 
 @media print {
